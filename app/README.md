@@ -1,46 +1,35 @@
-# Matic App Interface: Design System Sandbox
+# Design Sys: Design System Sandbox
 
 An interactive, production-ready component sandbox built to demonstrate how static Figma designs translate cleanly into highly performant, state-driven React components. 
+...
 
-Designed with the **2026 Next.js 16 + React 19** stack, this repository serves as the bridge between visual design tokens and local-first robotics app telemetry.
+## 🚀 Getting Started Locally
 
----
+1. **Clone and Navigate to the Repository:**
+   ```bash
+   git clone [https://github.com/your-username/design-sys.git](https://github.com/your-username/design-sys.git)
+   cd design-sys
+   ---
 
-## 🛠️ Tech Stack & System Architecture
+## Step 3: Update Visual Display Names
 
-* **Framework:** Next.js 16 (App Router paradigm)
-* **Core Library:** React 19 (Server/Client boundary separation)
-* **Styling Engine:** Tailwind CSS (Atomic layout-to-token utility class mapping)
-* **Animations:** Framer Motion (GPU-accelerated physical spring micro-interactions)
-* **Type Safety:** TypeScript (Strict interface contract enforcing)
+Let's change the header text in your app so it displays **"Design Sys"** instead of "matic" or "matic-interface".
 
----
+### A. `app/page.tsx`
+Open `app/page.tsx` and change the text in your header container (around line 20) from `"matic"` to `"Design Sys"`:
 
-## 📐 The Design-to-Code Pipeline
-
-To ensure the interface feels cohesive and respects design constraints, Figma properties are programmatically mapped directly to our utility classes:
-
-| Figma Property | Component Prop Value | Coded Style Class (Tailwind) |
-| :--- | :--- | :--- |
-| **Primary Variant** | `variant="primary"` | `bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-600/20` |
-| **Secondary Variant**| `variant="secondary"`| `bg-zinc-800 hover:bg-zinc-700 text-zinc-300 border border-zinc-700` |
-| **Danger Variant** | `variant="danger"`   | `bg-red-600 hover:bg-red-500 text-white shadow-lg shadow-red-600/20` |
-| **Size: Small** | `size="sm"`          | `px-3 py-1.5 text-xs rounded-xl` |
-| **Size: Medium** | `size="md"`          | `px-5 py-3 text-sm rounded-2xl` |
-| **Size: Large** | `size="lg"`          | `px-7 py-4 text-base rounded-[18px]` |
-
----
-
-## 🧩 Component Documentation
-
-### `<Button />`
-Located in `components/Button.tsx`. A highly versatile, modular button engineered to handle everything from standard settings navigation to critical local robotics interrupts.
-
-#### Props API:
-```typescript
-interface ButtonProps {
-  variant?: "primary" | "secondary" | "danger"; 
-  size?: "sm" | "md" | "lg";                     
-  children: React.ReactNode;                     
-  onClick?: () => void;                          
-}
+```tsx
+        {/* Logo and Device Status */}
+        <div className="space-y-3 w-full">
+          <div className="flex justify-between items-center px-1">
+            <h1 className="text-2xl font-bold tracking-tight text-white font-sans">
+              Design Sys
+            </h1>
+            <span className="px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 font-mono text-[10px] uppercase font-bold tracking-wider">
+              Local CV Active
+            </span>
+          </div>
+          <p className="text-xs text-neutral-500 text-left leading-relaxed">
+            Autonomous vacuum & mop. Private local system monitoring.
+          </p>
+        </div>
